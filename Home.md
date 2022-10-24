@@ -3,7 +3,9 @@ Planejamento e informações gerais do código
 
 > disponível [aqui](https://github.com/yago-marques/Dub-Dub/wiki/Plano-de-arquitetura)
 
-## Documentação - ainda não consegui terminar :(
+## Documentação 
 Responsabilidade detalhada de cada módulo do código de produção
+
+ainda não consegui terminar :(
 
 > disponível [aqui](https://github.com/yago-marques/Dub-Dub/wiki/Documenta%C3%A7%C3%A3o-(Source-de-produ%C3%A7%C3%A3o))
