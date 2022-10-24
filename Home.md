@@ -1,5 +1,5 @@
 ## Plano de arquitetura
-Planejamento do código
+Planejamento e informações gerais do código
 
 > disponível [aqui](https://github.com/yago-marques/Dub-Dub/wiki/Plano-de-arquitetura)
 
