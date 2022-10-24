@@ -1,9 +1,9 @@
 ## Plano de arquitetura
 Planejamento do código
 
-disponível [aqui](https://github.com/yago-marques/Dub-Dub/wiki/Plano-de-arquitetura)
+> disponível [aqui](https://github.com/yago-marques/Dub-Dub/wiki/Plano-de-arquitetura)
 
 ## Documentação
 Responsabilidade detalhada de cada módulo do código de produção
 
-disponível [aqui](https://github.com/yago-marques/Dub-Dub/wiki/Documentação)
+> disponível [aqui](https://github.com/yago-marques/Dub-Dub/wiki/Documentação)
