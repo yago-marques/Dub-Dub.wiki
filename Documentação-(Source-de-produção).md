@@ -1,0 +1,6 @@
+# Networking Client
+Pasta resposável por armazenar configurações de API, como endpoints de seguem um protocolo genérico. Além disso, tem um HTTPClient com um método `get` genérico, que uso de diferentes formas na camada `Worker`
+
+# Core Data Client
+Basicamente, nessa pasta são armazenadas as entidades do core data e também o CoreDataManager, uma struct com métodos de `fetch` e `create`
+
