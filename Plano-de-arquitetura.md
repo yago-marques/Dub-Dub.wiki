@@ -1,6 +1,6 @@
 ## Frameworks
 
-Foram usados os frameworks nativos, oferecidos pela apple, segue a lista:
+Foram usados os frameworks nativos, oferecidos pela apple, segue a tabela:
 
 | Caso                    |      Framework      |
 |-------------------------|:-------------------:|
