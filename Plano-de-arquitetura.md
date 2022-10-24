@@ -37,6 +37,7 @@ A lista inicial de personagens da primeira requisição de sucesso vai persistir
 
 
 ## Design Pattern Arquitetural: VIP - Arquitetura limpa
+<img width="714" alt="197085829-789447b5-14de-4b9a-8761-083099549ec9" src="https://user-images.githubusercontent.com/84297648/197425608-e1954bfc-f182-4cca-995e-d326bd3781ca.png">
 
 por que VIP? porque era um pattern que estava estudando a teoria já faz um tempo, então me desafiar a colocar o VIP em prática foi um dos motivos. Além disso, o VIP separa praticamente todas as responsabilidades e não exige uma dependência de framework para reatividade, como `combine`, isso acabou facilitando o processo de desenvolvimento.
 
